@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase Successful</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: #F7F7F7;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            padding-bottom: 20px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            align-items: center;
+        }
+
+        .back-btn, .profile-btn {
+            background: #fff;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #eee;
+            cursor: pointer;
+        }
+
+        .success-box {
+            background-color: #fff;
+            margin: 0 15px 20px 15px;
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .check-circle {
+            width: 60px;
+            height: 60px;
+            background-color: #00E6B3;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            box-shadow: 0 0 20px rgba(0, 230, 179, 0.4);
+            animation: scaleIn 0.5s ease-out;
+        }
+
+        @keyframes scaleIn {
+            from { transform: scale(0); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .success-box h2 {
+            margin: 0 0 10px 0;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .success-box p {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .email-link {
+            color: #000;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        .spam-note {
+            font-size: 0.75rem;
+            color: #999;
+            margin-top: 20px;
+        }
+
+        .content-section {
+            padding: 0 20px;
+        }
+
+        .content-section h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .item-row {
+            background: #fff;
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            border: 1px solid #EAEAEA;
+        }
+
+        .item-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .item-label {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .btn-action {
+            background-color: #E0E0E0;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #333;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .btn-action:hover {
+            background-color: #D0D0D0;
+        }
+
+        .footer-btns {
+            padding: 10px 20px;
+        }
+
+        .big-btn {
+            width: 100%;
+            background-color: #E0E0E0;
+            border: none;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: 0.3s;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .big-btn:hover {
+            background-color: #D6D6D6;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="back-btn"><i data-lucide="arrow-left"></i></div>
+        <div class="profile-btn"><i data-lucide="user"></i></div>
+    </div>
+
+    <div class="success-box">
+        <div class="check-circle">
+            <i data-lucide="check" size="32"></i>
+        </div>
+        <h2>Purchase successful</h2>
+        <p>We have sent the receipt and a link to access your purchased content to <span class="email-link">yourmail@gmail.com</span></p>
+        <p class="spam-note">Didn't receive email? Check Spam folder and don't forget to mark it as 'Not Spam'.</p>
+    </div>
+
+    <div class="content-section">
+        <h3>Purchased content</h3>
+        
+        <div class="item-row">
+            <div class="item-info">
+                <i data-lucide="link" size="20"></i>
+                <span class="item-label">Link</span>
+            </div>
+            <a href="https://youtu.be/WAt9Ibks23M" target="_blank" class="btn-action">Open link</a>
+        </div>
+
+        <div class="item-row">
+            <div class="item-info">
+                <i data-lucide="link" size="20"></i>
+                <span class="item-label">Link</span>
+            </div>
+            <a href="https://join.honeygain.com/PARTH49CFB" target="_blank" class="btn-action">Open link</a>
+        </div>
+
+        <div class="item-row">
+            <div class="item-info">
+                <i data-lucide="file-text" size="20"></i>
+                <span class="item-label">Digital File</span>
+            </div>
+            <a href="https://drive.google.com/file/d/1PLqf3kC8BiGkw3lGO5eL27GU9OgphGrw/view?usp=drivesdk" target="_blank" class="btn-action">Download</a>
+        </div>
+    </div>
+
+    <div class="footer-btns">
+        <a href="https://your-paymentpage.vercel.app/" target="_blank" class="big-btn">Invite friends</a>
+        
+        <a href="https://wa.me/message/YVYCZ3HKPYOIP1" target="_blank" class="big-btn">
+            <i data-lucide="headphones" size="18"></i> Support
+        </a>
+    </div>
+</div>
+
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>
